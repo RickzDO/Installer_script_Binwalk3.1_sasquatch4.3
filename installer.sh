@@ -25,7 +25,7 @@ rm -rf "$BINWALK_DIR" "$VENV_DIR" "$SASQ_SRC" "$BUILD_FILES_DIR" "$SQUASHFS_DIR"
 
 echo "=== 2. Instalando dependencias del sistema necesarias ==="
 sudo apt-get update
-sudo apt-get install -y python3-venv build-essential liblzma-dev liblzo2-dev zlib1g-dev wget git patch mtd-utils gzip bzip2 tar arj p7zip-full p7zip-rar cabextract squashfs-tools sleuthkit lzop lhasa zstd libssl-dev pkg-config
+sudo apt-get install -y python3-venv build-essential liblzma-dev liblzo2-dev zlib1g-dev wget git patch mtd-utils gzip bzip2 tar arj p7zip-full p7zip-rar cabextract squashfs-tools sleuthkit lzop lhasa zstd libssl-dev pkg-config curl
 
 echo "=== 3. Creando y activando entorno virtual para instalación ==="
 python3 -m venv "$VENV_DIR"
